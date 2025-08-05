@@ -1,0 +1,20 @@
+{
+    "collab_server" : "",
+    "contents" : "# vytvareni promennych \nx = 1:10\ny = c(11, 10, 7, 9, 8, 4, 4, 5, 3, 10) # c spoji promenne dohromady\n\n# vytvoreni datovych tabulek\nmatice_a = matrix(c(38, 14, 11, 51), nrow = 2) # matrix vytvori matici, nrow je pocet radku\nmatice_b = matrix(c(38, 14, 11, 51, 10, 20), nrow = 2) \n\nmatice_c = as.matrix(c(6, 4, 2, 8)) # to same, trochu jinak, pozor na jeden sloupec\ndim(matice_c) = c(2,2) # nastaveni dimenze pro existujici matici\n\n# nacteni dat pro EDA\ndata = read.table(file.choose(), header = T, row.names = 1) # row.names = 1 nastavi prvni sloupec jako nazvy radku\nattach(data)\n\n\n# zakladi charakteristiky dat\nsummary(data)\n\n# zobrazeni dat\nhist(Worm.density) # histogram\n\nplot(Area, Worm.density) # zobrazeni zavislosti plochy na hustote cervu\nplot(Vegetation, Worm.density)\n",
+    "created" : 1503057357854.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3687220050",
+    "id" : "86DB774E",
+    "lastKnownWriteTime" : 1502994191,
+    "last_content_update" : 1502994191,
+    "path" : "C:/Users/as/Desktop/stat_prazdniny/priklad_one/skript.R",
+    "project_path" : "skript.R",
+    "properties" : {
+    },
+    "relative_order" : 3,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

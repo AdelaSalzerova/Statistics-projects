@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df1=read.table(\"oddil.txt\",header = T)\nattach(df1)\nsummary(df1)\nchisq.test(df1)\n\n",
+    "created" : 1502993809308.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1348725365",
+    "id" : "EBC41C1D",
+    "lastKnownWriteTime" : 1503075553,
+    "last_content_update" : 1503075553664,
+    "path" : "C:/Users/as/Desktop/stat_prazdniny/priklad_one/prvni_priklad.R",
+    "project_path" : "prvni_priklad.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

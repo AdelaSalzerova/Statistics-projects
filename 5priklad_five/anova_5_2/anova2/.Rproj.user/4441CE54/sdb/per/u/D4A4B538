@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "dr=read.table(\"cv5_bacteria.txt\",header = T)\nattach(dr)\nshapiro.test(toxin)\nhist(toxin)\nqqnorm(toxin)\nqqline(toxin)\nbartlett.test(toxin~diagnosis)\nbartlett.test(toxin~species)\nboxplot(toxin~diagnosis)\nboxplot(toxin~species)\ninteraction.plot(species,diagnosis,toxin)\nkruskal.test(toxin~diagnosis)\nkruskal.test(toxin~species)\n",
+    "created" : 1504079930898.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "1897973559",
+    "id" : "D4A4B538",
+    "lastKnownWriteTime" : 7598543875328668517,
+    "last_content_update" : 1504082366978,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

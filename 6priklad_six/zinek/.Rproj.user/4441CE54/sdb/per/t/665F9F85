@@ -1,0 +1,28 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1504091765966.000,
+    "dirty" : false,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "0",
+    "id" : "665F9F85",
+    "lastKnownWriteTime" : 3419473789575321445,
+    "last_content_update" : 1504091765966,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "cacheKey" : "1bizuokcyt",
+        "caption" : "df",
+        "contentUrl" : "grid_resource/gridviewer.html?env=&obj=df&cache_key=1bizuokcyt",
+        "displayedObservations" : 34,
+        "environment" : "",
+        "object" : "df",
+        "totalObservations" : 34,
+        "variables" : 4
+    },
+    "relative_order" : 2,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_dataframe"
+}

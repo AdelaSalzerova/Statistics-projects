@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df=read.table(\"T_testdata.txt\",header=T)\nt.test(df)\n\nshapiro.test(df$gardenA)\nshapiro.test(df$gardenB)\nhist(df$gardenA)\nhist(df$gardenB)\n\ndf2=read.table(\"T_testdata.txt\",header=T)\ndf2=stack(df2)\nshapiro.test(df2$values)\nhist(df2$values)\n\nbartlett.test(df)\nboxplot(df)\n\nfisher.test(df)\nt.test(df$gardenA,df$gardenB,var.equal =T) \n\n\n\n\nt.test(df$gardenA,df$gardenB, var.equal=TRUE, paired=FALSE)\nt.test(df$gardenA,df$gardenB, var.equal=TRUE, paired=TRUE)\n\nattach(df)\nwilcox.test(gardenA, gardenB)\n\n",
+    "created" : 1503676680934.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "1245458776",
+    "id" : "F1778A9D",
+    "lastKnownWriteTime" : 4264967336809620329,
+    "last_content_update" : 1503688399760,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

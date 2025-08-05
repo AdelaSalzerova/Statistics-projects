@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df=read.table(\"diatom_data.txt\",header = T)\nattach(df)\nshapiro.test(DIVERSTY)\nbartlett.test(DIVERSTY~ZINC)\nhist(DIVERSTY)\nqqnorm(DIVERSTY)\nqqline(DIVERSTY)\ntable(df$ZINC)\ntable(df$DIVERSTY)\nsummary(df$DIVERSTY)\nboxplot(DIVERSTY~ZINC)\nan=aov(DIVERSTY~ZINC)\nsummary(an)\nTukeyHSD(DIVERSTY~ZINC)\n\nmd1 = lm (DIVERSTY~ZINC)\nanova(md1)\n\nmd2 = lm(DIVERSTY~STREAM)\nsummary(md2)\nboxplot(DIVERSTY~STREAM)\nanova(md2)\nmd3A = aov(DIVERSTY~ZINC*STREAM)\nsummary(md3A)\n#library nlme#\nmd3 = lme(DIVERSTY~ZINC, random = ~1|STREAM)\nsummary(md3)\nanova(md3)\nanova(md3, md1)\n",
+    "created" : 1504091742827.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "3659225983",
+    "id" : "7AA2D755",
+    "lastKnownWriteTime" : 32651513917866099,
+    "last_content_update" : 1504092837910,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "an=read.table(\"garden_onew.txt\",header=T)\nattach(an)\nhist(ozone)\nplot(ozone~garden)\nshapiro.test(ozone)\nbartlett.test(ozone~garden)\nsummary(an)\nqqnorm(ozone)\nabline(ozone)\n\noneway.test(ozone~garden, var.equal = T)\nm=aov(ozone~garden)\n\nmd1 = aov(ozone~garden)\nsummary(md1)\n\nmd2 = lm(ozone~garden)\nsummary(md2)\n\nbarplot(tapply(ozone, list(garden), mean), bes = T)\n\n?interaction.plot\ninteraction.plot(A,B,C)\n",
+    "created" : 1503775595963.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "1737363710",
+    "id" : "B6DF03C9",
+    "lastKnownWriteTime" : 4264967336809620329,
+    "last_content_update" : 1503826722783,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

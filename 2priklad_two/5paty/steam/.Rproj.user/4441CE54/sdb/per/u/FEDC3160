@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df=read.table(\"stream.txt\",header=T)\nshapiro.test(df$down)\nshapiro.test(df$up)\nattach(df)\nrozdil=down-up\nshapiro.test(rozdil)\nbartlett.test(df)\nfisher.test(down,up)\nF.ratio=var(down)/var(up)\nF.ratio\nqf(0.975,9,9)\n\nhist(up)\nhist(down)\nhist(rozdil)\nsummary(df)\nboxplot(df)\nt.test(down,up, var.equal = T,paired = T)\n\n",
+    "created" : 1503750276761.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "553213427",
+    "id" : "FEDC3160",
+    "lastKnownWriteTime" : 4264967336809620329,
+    "last_content_update" : 1503754700010,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

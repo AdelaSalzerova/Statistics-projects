@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df1=read.table(\"vahy_prepsane.txt\",header = T)\nsummary(df1)\nattach(df1)\nshapiro.test(df1$vaha_post)\nshapiro.test(df1$vaha_pred)\nhist(df1$vaha_pred)\nhist(df1$vaha_post)\n\nboxplot(df1)\nfisher.test(vaha_pred,vaha_post)\nvar.test(df~)\n\nrozdil=vaha_pred-vaha_post\nt.test(rozdil)\n\nwith(df1,t.test(vaha_pred,vaha_post,paired = T)\n     \nwith(df1,t.test(rozdil,mu=0))    \nt.test(vaha_post, vaha_pred, mu = 0, paired = T)\n\nt.test(vaha_post,vaha_pred,paired = T)\nt.test(vaha_post,vaha_pred, mu =0, var.equal = T)\n",
+    "created" : 1503307684345.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2665331407",
+    "id" : "A6134F08",
+    "lastKnownWriteTime" : 1503345441,
+    "last_content_update" : 1503345441470,
+    "path" : "C:/Users/as/Desktop/stat_prazdniny/priklad_one/treti_priklad/treti.R",
+    "project_path" : "treti.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

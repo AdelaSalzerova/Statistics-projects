@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df1=read.table(\"fisher.txt\",header = T)\nattach(df1)\nsummary(df1)\nfisher.test(tree,nests)\n\n\n",
+    "created" : 1503398482401.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1665748130",
+    "id" : "B5F506F8",
+    "lastKnownWriteTime" : 1503400218,
+    "last_content_update" : 1503400218071,
+    "path" : "C:/Users/as/Desktop/stat_prazdniny/priklad_two/3treti/ants/ants.R",
+    "project_path" : "ants.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

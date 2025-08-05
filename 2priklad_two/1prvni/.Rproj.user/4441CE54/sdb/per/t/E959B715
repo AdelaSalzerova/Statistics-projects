@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df1=read.table(\"heartatk_whole.txt\",header = T,row.names = 1)\nattach(df1)\ntable(SEX)\nhist(df1$SEX)\nsummary(df1)\nchisq.test(table(SEX))\ntable(SEX,DIED)\nsummary(DIED)\n\nresults = chisq.test(table(SEX,DIED))\nresults$expected\nchisq.test(table(SEX, DIED), correct = F)\n",
+    "created" : 1503345290330.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "671554359",
+    "id" : "E959B715",
+    "lastKnownWriteTime" : 1503762367,
+    "last_content_update" : 1503762367761,
+    "path" : "C:/Users/as/Desktop/stat_prazdniny/2priklad_two/1prvni/1.R",
+    "project_path" : "1.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

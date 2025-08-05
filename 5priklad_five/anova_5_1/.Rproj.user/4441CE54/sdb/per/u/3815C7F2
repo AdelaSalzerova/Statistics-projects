@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df=read.table(\"growth.txt\",header=T)\nattach(df)\nshapiro.test(gain)\nhist(gain)\nbartlett.test(gain~diet)\nbartlett.test(gain~supplement)\nqqnorm(gain)\nqqline(gain)\nboxplot(gain~diet)\n\nboxplot(gain~supplement)\ninteraction.plot(,supplement,diet,gain)\n\nmq1=aov(gain~diet)\nsummary(mq1)\nmd3A = aov(gain~diet*supplement)\nsummary(md3A)\n?lm\nm2=aov(gain~supplement)\nsummary(m2)\nTukeyHSD(gain~diet)\n\nl=lm(gain~diet)\nt1=TukeyHSD(mq1)\nplot(t1)\n\nTukeyHSD(m2)\nsummary(t2)\n",
+    "created" : 1504013733069.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "1638864758",
+    "id" : "3815C7F2",
+    "lastKnownWriteTime" : 4264967336809620329,
+    "last_content_update" : 1504018001242,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

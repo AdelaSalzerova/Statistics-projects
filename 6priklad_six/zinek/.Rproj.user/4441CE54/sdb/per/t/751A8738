@@ -1,0 +1,28 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1504092016749.000,
+    "dirty" : false,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "0",
+    "id" : "751A8738",
+    "lastKnownWriteTime" : 7378059611349197427,
+    "last_content_update" : 1504092016749,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "cacheKey" : "uckav4qge8",
+        "caption" : "df$ZINC",
+        "contentUrl" : "grid_resource/gridviewer.html?env=_rs_no_env&obj=&cache_key=uckav4qge8",
+        "displayedObservations" : 34,
+        "environment" : "_rs_no_env",
+        "object" : "",
+        "totalObservations" : 34,
+        "variables" : 1
+    },
+    "relative_order" : 3,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_dataframe"
+}

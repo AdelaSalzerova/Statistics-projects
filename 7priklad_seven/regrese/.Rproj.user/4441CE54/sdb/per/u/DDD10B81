@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "df=read.table(\"oat.txt\",header = T)\nattach(df)\nshapiro.test(yield)\nhist(yield)\nplot(yield,grain)\nqqnorm(yield)\nqqline(yield)\nabline(y)\nm1=lm(yield~grain)\nsummary(m1)\n\nmd2=update(md1,yield~grain,-1)\n",
+    "created" : 1504099104379.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "432077313",
+    "id" : "DDD10B81",
+    "lastKnownWriteTime" : 3419473789575321445,
+    "last_content_update" : 1504099939115,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

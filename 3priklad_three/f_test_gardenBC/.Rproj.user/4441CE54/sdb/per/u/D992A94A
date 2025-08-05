@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "f=read.table(\"f_test.txt\",header=T)\nattach(f)\n\nshapiro.test(f$gardenB)\nshapiro.test(f$gardenC)\nbartlett.test(f)\n\n hist(gardenC)\n hist (gardenB)\n qqnorm(gardenC)\n qqline(gardenC, lty =2)\n qqnorm(gardenB)\n qqline(gardenB, lty =2)\n qqplot(gardenC)\n summary (gardenC)\n summary (gardenB)\nboxplot(f)\nfisher.test(f)\n\n var(gardenB)\nvar (gardenC)\n F.ratio = var(gardenC)/var(gardenB)\n F.ratio\n\n qf(0.975,9,9)\n  2*(1-pf(F.ratio,9,9))\n \n \n  var.test(gardenB,gardenC)\n \n",
+    "created" : 1503767443668.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "4185584482",
+    "id" : "D992A94A",
+    "lastKnownWriteTime" : 32651513917866099,
+    "last_content_update" : 1503769509954,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}
